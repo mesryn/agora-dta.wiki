@@ -1,4 +1,4 @@
-Installation du module FAQ
+# # Installation du module FAQ
 
 
 Création de la base de données :
